@@ -1,0 +1,4 @@
+node_modules
+core/build
+core/memlab
+.git
